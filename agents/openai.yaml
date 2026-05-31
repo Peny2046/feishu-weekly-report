@@ -1,0 +1,4 @@
+interface:
+  display_name: "Feishu Weekly Report"
+  short_description: "Generate concise weekly reports from Feishu docs"
+  default_prompt: "Use $feishu-weekly-report to draft this week’s concise weekly report from prior Feishu reports and current work docs."
