@@ -19,7 +19,7 @@ Keep it concise and write in numbered bullets.
 
 ```text
 Use $feishu-weekly-report to draft this week's report.
-Search my Feishu docs for recent weekly reports and this week's work docs about "算法", "动作库", and "数据采集".
+Search my Feishu docs for recent weekly reports and this week's work docs about "前端优化", "接口联调", and "权限管理".
 If search is unavailable, ask me for links.
 ```
 

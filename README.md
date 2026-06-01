@@ -82,13 +82,13 @@ Keep it concise and use numbered bullets.
 ```markdown
 **本周工作**
 
-1. 完成训练算法 PRD 的进一步梳理，明确固件、算法 SDK、App 和云端的职责边界。
+1. 完成用户设置页的前端交互优化，统一表单校验、错误提示和保存流程，提升配置修改的稳定性。
 
-2. 细化 IMU 次数识别、起杠过滤、绳索单双侧计次等核心逻辑，为后续算法开发和联调提供依据。
+2. 梳理账号权限相关接口的联调问题，明确前后端字段映射和异常状态处理，为后续验收提供依据。
 
 **下周计划**
 
-1. 结合实际采集数据验证算法逻辑，重点关注计次准确率、速度/行程误差和动作场景稳定性。
+1. 继续推进权限管理模块的联调和回归测试，重点关注边界角色、接口错误码和页面状态一致性。
 ```
 
 ## Safety And Privacy
@@ -97,6 +97,7 @@ Keep it concise and use numbered bullets.
 - The skill should prefer direct document URLs over broad workspace discovery when possible.
 - If search or directory traversal is blocked by Feishu permissions, the agent should ask for links instead of repeatedly requesting broader scopes.
 - Generated reports should only include claims supported by source materials or user-provided notes.
+- Public examples must be fictional, anonymized, and free of company, product, project, customer, or domain-specific confidential details.
 
 ## Repository Layout
 

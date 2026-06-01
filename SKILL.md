@@ -51,7 +51,7 @@ Use this skill to produce a weekly report that matches the user's existing repor
 
 5. **Connect last week's plan to this week's report.**
    - Check whether this week's work addresses last week's `下周计划`.
-   - Phrase continuity naturally, e.g. "继续推进", "结合实际采集数据验证", "围绕...进一步梳理".
+   - Phrase continuity naturally, e.g. "继续推进", "结合联调结果验证", "围绕...进一步梳理".
    - If a planned item is missing from current sources, omit it or mention it cautiously only if the user explicitly asks for gaps.
 
 6. **Draft the weekly report.**
@@ -76,3 +76,4 @@ Read [references/report-style.md](references/report-style.md) when writing or re
 - If a Feishu URL resolves to an unsupported document type, resolve the object type first, then use the relevant `sheets` or `base` command.
 - If evidence is thin, produce a conservative draft and label uncertain parts as suggestions only when necessary.
 - Do not create, update, delete, share, or send Feishu content while drafting unless the user explicitly asks for that action.
+- When publishing or documenting this skill publicly, use only fictional or anonymized examples. Never reuse a user's real company, product, project, customer, metric, or domain-specific work details.

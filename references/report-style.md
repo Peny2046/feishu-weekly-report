@@ -34,9 +34,9 @@ For English or non-Chinese reports, keep the same logic but translate headings a
 
 When prior report has `下周计划`, make this week's `本周工作` answer it:
 
-- Prior: "推进正式数据采集" -> Current: "结合实际采集数据验证..."
-- Prior: "优化脚本字段和画面要求" -> Current: "继续整理动作库/课程库相关需求..."
-- Prior: "为后续算法优化提供数据基础" -> Current: "围绕训练算法 PRD 细化指标和验收标准..."
+- Prior: "推进正式联调" -> Current: "结合联调结果验证..."
+- Prior: "优化页面字段和异常提示" -> Current: "继续整理设置页/权限模块相关需求..."
+- Prior: "为后续版本验收提供数据基础" -> Current: "围绕权限管理模块细化验收标准..."
 
 ## Length Targets
 
